@@ -1,18 +1,16 @@
-HUZAI MARKET legal/support pages starter pack
+HUZAI MARKET updated legal/support pages
 
-Files:
-- index.html
-- privacy.html
-- terms.html
-- support.html
-- delete-account.html
+Publisher supplied: Hussein
+Support email supplied: huzai5200@gmail.com
 
-Before publishing:
-1. Replace [Developer/Publisher legal name] with the actual responsible publisher name.
-2. Replace every [SUPPORT EMAIL] with a dedicated, working support email.
-3. Review privacy disclosures against the actual app/Firebase settings and all enabled SDKs.
-4. Confirm supplier/payment integrations before describing any data sharing with them.
-5. Implement and test in-app account deletion and deletion of associated Firebase data.
-6. Have a parent/guardian and a qualified local adviser review the pages before real commercial use.
+Files: index.html, privacy.html, terms.html, support.html, delete-account.html, README.txt
 
-These are starter templates, not legal advice. Do not submit pages containing placeholders.
+Before store submission:
+1. Confirm that Hussein is the correct public-facing publisher name and use any fuller legal/business identity required by your store account.
+2. Confirm huzai5200@gmail.com is active, accessible and monitored.
+3. Check the privacy policy against the actual app, Firebase products, analytics SDKs and supplier/payment integrations.
+4. Implement and test in-app account deletion and deletion of associated Firebase data. The external page alone does not perform deletion.
+5. Publish accurate delivery, returns and refunds information before taking real orders or payments.
+6. Have a parent/guardian and qualified local adviser review these starter documents before commercial launch.
+
+These are starter templates, not legal advice.
